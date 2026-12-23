@@ -1,0 +1,14 @@
+{
+  "app/src/main/res/mipmap-anydpi-v26/ic_pointage_atelier.xml": "6c52d1ffc6e553f37d8b8c0efb31183de4b3208d7682a2b954e867efcb9813d8",
+  "app/src/main/res/mipmap-hdpi/ic_pointage_atelier.png": "575d9af23046e555dfc91eab318129b33044be7fa1e281f206ba23823fcac127",
+  "app/src/main/res/mipmap-hdpi/ic_pointage_atelier_foreground.png": "c59c13ce04a123524affbf23da83b1cc2b3dc2773db50200d9d95a34eb2a6dfe",
+  "app/src/main/res/mipmap-mdpi/ic_pointage_atelier.png": "e745689251d38ccca793fa2325ba9194c370833750d69af8c1a7269e431a2e7b",
+  "app/src/main/res/mipmap-mdpi/ic_pointage_atelier_foreground.png": "1b6f92abadabcb957fdc2bc0fe3417b4ec7ae612f073d1ef7cecbf6061ac7a10",
+  "app/src/main/res/mipmap-xhdpi/ic_pointage_atelier.png": "616bd602d8c4d528e29f34b82bef4a3681b0a3df86d6d61c1a0dfa8a53d6a296",
+  "app/src/main/res/mipmap-xhdpi/ic_pointage_atelier_foreground.png": "49a7c03f057b659df833b1f224f8e1f6ba852065603989df50f2ae3b22aa446b",
+  "app/src/main/res/mipmap-xxhdpi/ic_pointage_atelier.png": "2e38b3e19cf2d8717d709f437e8633be094b9b1d17483028839c22b14dcda80c",
+  "app/src/main/res/mipmap-xxhdpi/ic_pointage_atelier_foreground.png": "c320655fc824c46465c19514ead353c14d69e826eca22c953f364479c29d0c33",
+  "app/src/main/res/mipmap-xxxhdpi/ic_pointage_atelier.png": "d7d589c9b9c6a60066d8183f3391bd1243c6e70022d35a2ba1fffd45d1e1cdd2",
+  "app/src/main/res/mipmap-xxxhdpi/ic_pointage_atelier_foreground.png": "89c2c7586fe139668afe3d8bfb0bbfa04fc0cb0d25ac9efbbb43b961d9cfc3c0",
+  "app/src/main/res/values/ic_pointage_atelier_background.xml": "c1835a3d2c63116510c1f4c255f3e4dc93b94fd140e5346be54c23bbd4f20575"
+}
